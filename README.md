@@ -7,3 +7,9 @@ Purpose: Limit the scope of how files can be found and traced to only types and 
 
 
 Practicallity: Unsure, but not very.
+
+
+Before:
+<img width="2345" height="693" alt="image" src="https://github.com/user-attachments/assets/971ccdfa-4048-4be5-9431-3aa26a6a63ed" />
+
+After:
