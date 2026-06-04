@@ -14,3 +14,5 @@ Before:
 
 After:
 <img width="2116" height="512" alt="image" src="https://github.com/user-attachments/assets/464f9f15-c17a-4a9f-b47d-95fb77fcb27e" />
+
+It started as this but now I have it auto-sort my downloads folder into sorted locations by file type categories, and well, yeah. It still does the obfuscation still too.
