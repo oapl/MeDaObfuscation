@@ -13,4 +13,4 @@ Before:
 <img width="2345" height="693" alt="image" src="https://github.com/user-attachments/assets/971ccdfa-4048-4be5-9431-3aa26a6a63ed" />
 
 After:
-<img width="2560" height="1380" alt="image" src="https://github.com/user-attachments/assets/9d3ee84a-86b6-432f-905b-dfb787bfa857" />
+<img width="2347" height="675" alt="image" src="https://github.com/user-attachments/assets/1c409e8b-a716-4851-8a4d-9ec406194faf" />
